@@ -1,0 +1,1538 @@
+[
+  {
+    "session_id": "session_1",
+    "agent_id": "agent-with-memory",
+    "team_id": null,
+    "user_id": null,
+    "workflow_id": null,
+    "session_data": {
+      "session_state": {},
+      "session_metrics": {
+        "input_tokens": 7879,
+        "output_tokens": 417,
+        "total_tokens": 8296,
+        "audio_input_tokens": 0,
+        "audio_output_tokens": 0,
+        "audio_total_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "reasoning_tokens": 0,
+        "timer": null,
+        "time_to_first_token": null,
+        "duration": 10.898074126005667,
+        "provider_metrics": null,
+        "additional_metrics": null
+      }
+    },
+    "metadata": null,
+    "agent_data": {
+      "name": "agent_with_memory",
+      "agent_id": "agent-with-memory",
+      "model": {
+        "id": "gemini-2.0-flash-001",
+        "name": "Gemini",
+        "provider": "Google"
+      }
+    },
+    "runs": [
+      {
+        "run_id": "09b90874-ab0e-439c-88d5-686c7485b016",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 85,
+          "output_tokens": 20,
+          "total_tokens": 105,
+          "time_to_first_token": 0.002647083001647843,
+          "duration": 0.9595697920012753
+        },
+        "session_state": {},
+        "created_at": 1764538837,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "a3c2d0b5-3169-4a19-928f-502b61a99932",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538837
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          }
+        ],
+        "input": {
+          "input_content": "Hi, My name is Kiran Kumar"
+        }
+      },
+      {
+        "run_id": "421c5344-876d-4601-94e9-2eca6e814008",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Yes, your name is Kiran Kumar.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 112,
+          "output_tokens": 9,
+          "total_tokens": 121,
+          "time_to_first_token": 0.0013046250023762695,
+          "duration": 0.9224931669996295
+        },
+        "session_state": {},
+        "created_at": 1764538839,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "9cf50a15-a35f-49b8-905b-4136eb23f28c",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538839
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          }
+        ],
+        "input": {
+          "input_content": "Can you tell me my name?"
+        }
+      },
+      {
+        "run_id": "31690ef8-7010-4c79-a14e-2d5f1fb51a2b",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 225,
+          "output_tokens": 16,
+          "total_tokens": 241,
+          "time_to_first_token": 0.001486875000409782,
+          "duration": 0.9257734589991742
+        },
+        "session_state": {},
+        "created_at": 1764538841,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "12fd2329-68de-4e4d-9001-c8efc3f61d30",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538841
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          }
+        ],
+        "input": {
+          "input_content": "Tell me a joke that is funny?"
+        }
+      },
+      {
+        "run_id": "6b3b510d-973e-4567-9202-b6df90b0bbe5",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 699,
+          "output_tokens": 150,
+          "total_tokens": 849,
+          "time_to_first_token": 0.0016300000024784822,
+          "duration": 1.635385542002041
+        },
+        "session_state": {},
+        "created_at": 1764538843,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "b4a8ac02-15a8-43f4-be19-64bc356e0fee",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538843
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          }
+        ],
+        "input": {
+          "input_content": "Generate a paragraph on Machine Learning"
+        }
+      },
+      {
+        "run_id": "e7e7511c-e1a3-42cf-a2b7-25a841e01a46",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Your name is Kiran Kumar.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 510,
+          "output_tokens": 7,
+          "total_tokens": 517,
+          "time_to_first_token": 0.0017791669997677673,
+          "duration": 0.9234341250012221
+        },
+        "session_state": {},
+        "created_at": 1764538846,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "13656041-29b5-45e4-bdd1-ad9008d9e17f",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538846
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          }
+        ],
+        "input": {
+          "input_content": "Tell me what is my name?"
+        }
+      },
+      {
+        "run_id": "3fa35fd6-053c-46a2-b2d8-3879ec57db7a",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 816,
+          "output_tokens": 22,
+          "total_tokens": 838,
+          "time_to_first_token": 0.0024682080002094153,
+          "duration": 1.1462472079983854
+        },
+        "session_state": {},
+        "created_at": 1764538925,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "93bd0dc0-2a1c-4682-9ecf-4b160c028d18",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538925
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          },
+          {
+            "id": "1bfc87c8-488b-44b7-b46c-7a78e2f58fac",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538925
+          },
+          {
+            "id": "8cad8609-2d95-4ace-b34a-d5144551e895",
+            "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 816,
+              "output_tokens": 22,
+              "total_tokens": 838
+            },
+            "created_at": 1764538925
+          }
+        ],
+        "input": {
+          "input_content": "Hi, My name is Kiran Kumar"
+        }
+      },
+      {
+        "run_id": "69d0dd3b-bcec-400b-8ea1-ceb855869a3d",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Yes, your name is Kiran Kumar.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 907,
+          "output_tokens": 9,
+          "total_tokens": 916,
+          "time_to_first_token": 0.0022386660020856652,
+          "duration": 0.9251018329996441
+        },
+        "session_state": {},
+        "created_at": 1764538927,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "79b61a66-7c7b-42df-8471-3f9375d7508c",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538927
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          },
+          {
+            "id": "1bfc87c8-488b-44b7-b46c-7a78e2f58fac",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538925
+          },
+          {
+            "id": "8cad8609-2d95-4ace-b34a-d5144551e895",
+            "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 816,
+              "output_tokens": 22,
+              "total_tokens": 838
+            },
+            "created_at": 1764538925
+          },
+          {
+            "id": "221652a4-7c24-4215-9693-2c364cc1a35b",
+            "content": "Can you tell me my name?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538927
+          },
+          {
+            "id": "8ced636a-65df-46d8-b34d-9abbef2d1374",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 907,
+              "output_tokens": 9,
+              "total_tokens": 916
+            },
+            "created_at": 1764538927
+          }
+        ],
+        "input": {
+          "input_content": "Can you tell me my name?"
+        }
+      },
+      {
+        "run_id": "79c93b2a-b2f8-4c6e-a30b-e564a5c5ca80",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Okay, here's another attempt at a funny joke:\n\nWhy did the scarecrow win an award?\n\nBecause he was outstanding in his field!\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 962,
+          "output_tokens": 32,
+          "total_tokens": 994,
+          "time_to_first_token": 0.002266749997943407,
+          "duration": 0.949191959000018
+        },
+        "session_state": {},
+        "created_at": 1764538929,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "00acc325-3c60-4854-87a7-84f2b22d2ef8",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538929
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          },
+          {
+            "id": "1bfc87c8-488b-44b7-b46c-7a78e2f58fac",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538925
+          },
+          {
+            "id": "8cad8609-2d95-4ace-b34a-d5144551e895",
+            "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 816,
+              "output_tokens": 22,
+              "total_tokens": 838
+            },
+            "created_at": 1764538925
+          },
+          {
+            "id": "221652a4-7c24-4215-9693-2c364cc1a35b",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538927
+          },
+          {
+            "id": "8ced636a-65df-46d8-b34d-9abbef2d1374",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 907,
+              "output_tokens": 9,
+              "total_tokens": 916
+            },
+            "created_at": 1764538927
+          },
+          {
+            "id": "f7ddbc6c-053d-4fc9-9456-7778b77bc23a",
+            "content": "Tell me a joke that is funny?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538929
+          },
+          {
+            "id": "e3305954-a69d-4276-b0c2-73eb157cb6af",
+            "content": "Okay, here's another attempt at a funny joke:\n\nWhy did the scarecrow win an award?\n\nBecause he was outstanding in his field!\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 962,
+              "output_tokens": 32,
+              "total_tokens": 994
+            },
+            "created_at": 1764538929
+          }
+        ],
+        "input": {
+          "input_content": "Tell me a joke that is funny?"
+        }
+      },
+      {
+        "run_id": "28df6648-b7be-4fd3-97c6-af3f919d6a48",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Machine learning (ML) is a powerful branch of artificial intelligence (AI) that empowers computer systems to learn from data and make predictions or decisions without explicit programming. ML algorithms analyze vast datasets to identify patterns, extract insights, and build predictive models. These models can then be used to classify new data, forecast future trends, or automate complex tasks. There are several main types of machine learning, including supervised learning, where the algorithm learns from labeled data; unsupervised learning, where the algorithm identifies patterns in unlabeled data; and reinforcement learning, where the algorithm learns through trial and error. ML is transforming industries across the board, enabling advancements in areas like medical diagnosis, fraud detection, personalized recommendations, and self-driving cars.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 2544,
+          "output_tokens": 145,
+          "total_tokens": 2689,
+          "time_to_first_token": 0.004327000002376735,
+          "duration": 1.637594916002854
+        },
+        "session_state": {},
+        "created_at": 1764538931,
+        "status": "COMPLETED",
+        "events": [],
+        "messages": [
+          {
+            "id": "4de8940b-bcf1-463d-8b44-3ff9e08786d8",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538931
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          },
+          {
+            "id": "1bfc87c8-488b-44b7-b46c-7a78e2f58fac",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538925
+          },
+          {
+            "id": "8cad8609-2d95-4ace-b34a-d5144551e895",
+            "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 816,
+              "output_tokens": 22,
+              "total_tokens": 838
+            },
+            "created_at": 1764538925
+          },
+          {
+            "id": "221652a4-7c24-4215-9693-2c364cc1a35b",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538927
+          },
+          {
+            "id": "8ced636a-65df-46d8-b34d-9abbef2d1374",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 907,
+              "output_tokens": 9,
+              "total_tokens": 916
+            },
+            "created_at": 1764538927
+          },
+          {
+            "id": "f7ddbc6c-053d-4fc9-9456-7778b77bc23a",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538929
+          },
+          {
+            "id": "e3305954-a69d-4276-b0c2-73eb157cb6af",
+            "content": "Okay, here's another attempt at a funny joke:\n\nWhy did the scarecrow win an award?\n\nBecause he was outstanding in his field!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 962,
+              "output_tokens": 32,
+              "total_tokens": 994
+            },
+            "created_at": 1764538929
+          },
+          {
+            "id": "d7ebaf06-965b-487d-a235-fdc27302582a",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538931
+          },
+          {
+            "id": "d7ec104b-a79c-46a0-a10e-8c9cd8483107",
+            "content": "Machine learning (ML) is a powerful branch of artificial intelligence (AI) that empowers computer systems to learn from data and make predictions or decisions without explicit programming. ML algorithms analyze vast datasets to identify patterns, extract insights, and build predictive models. These models can then be used to classify new data, forecast future trends, or automate complex tasks. There are several main types of machine learning, including supervised learning, where the algorithm learns from labeled data; unsupervised learning, where the algorithm identifies patterns in unlabeled data; and reinforcement learning, where the algorithm learns through trial and error. ML is transforming industries across the board, enabling advancements in areas like medical diagnosis, fraud detection, personalized recommendations, and self-driving cars.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 2544,
+              "output_tokens": 145,
+              "total_tokens": 2689
+            },
+            "created_at": 1764538931
+          }
+        ],
+        "input": {
+          "input_content": "Generate a paragraph on Machine Learning"
+        }
+      },
+      {
+        "run_id": "55decb11-d012-4ba9-8bbc-11a0eb376d91",
+        "agent_id": "agent-with-memory",
+        "agent_name": "agent_with_memory",
+        "session_id": "session_1",
+        "content": "Your name is Kiran Kumar.\n",
+        "content_type": "str",
+        "model": "gemini-2.0-flash-001",
+        "model_provider": "Google",
+        "metrics": {
+          "input_tokens": 1019,
+          "output_tokens": 7,
+          "total_tokens": 1026,
+          "time_to_first_token": 0.006297166000877041,
+          "duration": 0.873282125001424
+        },
+        "session_state": {},
+        "created_at": 1764538934,
+        "status": "COMPLETED",
+        "messages": [
+          {
+            "id": "ea6de908-d584-4f70-ac56-4fb27c0b1827",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1764538934
+          },
+          {
+            "id": "49fc6457-c1ca-490a-a389-7992404b5633",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538837
+          },
+          {
+            "id": "c857637e-b37b-4b22-a34e-5c5022e236a4",
+            "content": "Hello Kiran Kumar, it's nice to meet you! How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 85,
+              "output_tokens": 20,
+              "total_tokens": 105
+            },
+            "created_at": 1764538837
+          },
+          {
+            "id": "84fd4fbf-31c3-4e64-a8e1-17262c166ff7",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538839
+          },
+          {
+            "id": "87a5193a-0a19-4a95-aae4-f1e99b6c83d3",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 112,
+              "output_tokens": 9,
+              "total_tokens": 121
+            },
+            "created_at": 1764538839
+          },
+          {
+            "id": "713b5965-47f4-4f2d-8554-da55ca1ec6a7",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538841
+          },
+          {
+            "id": "f3f54b57-5845-428c-a935-1dd47c6d9631",
+            "content": "Why don't scientists trust atoms?\n\nBecause they make up everything!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 225,
+              "output_tokens": 16,
+              "total_tokens": 241
+            },
+            "created_at": 1764538841
+          },
+          {
+            "id": "59924915-88a6-484f-90ae-64011c28a3fa",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538843
+          },
+          {
+            "id": "e2bbba12-2d6d-4c25-9ae3-aeb9b5d022a3",
+            "content": "Machine learning (ML) is a subfield of artificial intelligence (AI) that focuses on enabling computer systems to learn from data without being explicitly programmed. Instead of relying on predefined rules, ML algorithms identify patterns, make predictions, and improve their performance over time as they are exposed to more data. This learning process involves building mathematical models that represent the underlying relationships within the data, allowing the system to generalize and make accurate inferences on unseen data. Machine learning encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning, each suited for different types of problems and data sets. Its applications are vast and span numerous industries, from healthcare and finance to transportation and entertainment, revolutionizing how we analyze information, automate tasks, and solve complex problems.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 699,
+              "output_tokens": 150,
+              "total_tokens": 849
+            },
+            "created_at": 1764538843
+          },
+          {
+            "id": "a2a30776-d183-4599-a005-ef283c7e022a",
+            "content": "Tell me what is my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538846
+          },
+          {
+            "id": "32e042dc-a1b3-4a7f-9d64-1ff6f4b5abfe",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 510,
+              "output_tokens": 7,
+              "total_tokens": 517
+            },
+            "created_at": 1764538846
+          },
+          {
+            "id": "1bfc87c8-488b-44b7-b46c-7a78e2f58fac",
+            "content": "Hi, My name is Kiran Kumar",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538925
+          },
+          {
+            "id": "8cad8609-2d95-4ace-b34a-d5144551e895",
+            "content": "Hello Kiran Kumar, it's good to hear from you again. How can I help you today?\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 816,
+              "output_tokens": 22,
+              "total_tokens": 838
+            },
+            "created_at": 1764538925
+          },
+          {
+            "id": "221652a4-7c24-4215-9693-2c364cc1a35b",
+            "content": "Can you tell me my name?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538927
+          },
+          {
+            "id": "8ced636a-65df-46d8-b34d-9abbef2d1374",
+            "content": "Yes, your name is Kiran Kumar.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 907,
+              "output_tokens": 9,
+              "total_tokens": 916
+            },
+            "created_at": 1764538927
+          },
+          {
+            "id": "f7ddbc6c-053d-4fc9-9456-7778b77bc23a",
+            "content": "Tell me a joke that is funny?",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538929
+          },
+          {
+            "id": "e3305954-a69d-4276-b0c2-73eb157cb6af",
+            "content": "Okay, here's another attempt at a funny joke:\n\nWhy did the scarecrow win an award?\n\nBecause he was outstanding in his field!\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 962,
+              "output_tokens": 32,
+              "total_tokens": 994
+            },
+            "created_at": 1764538929
+          },
+          {
+            "id": "d7ebaf06-965b-487d-a235-fdc27302582a",
+            "content": "Generate a paragraph on Machine Learning",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538931
+          },
+          {
+            "id": "d7ec104b-a79c-46a0-a10e-8c9cd8483107",
+            "content": "Machine learning (ML) is a powerful branch of artificial intelligence (AI) that empowers computer systems to learn from data and make predictions or decisions without explicit programming. ML algorithms analyze vast datasets to identify patterns, extract insights, and build predictive models. These models can then be used to classify new data, forecast future trends, or automate complex tasks. There are several main types of machine learning, including supervised learning, where the algorithm learns from labeled data; unsupervised learning, where the algorithm identifies patterns in unlabeled data; and reinforcement learning, where the algorithm learns through trial and error. ML is transforming industries across the board, enabling advancements in areas like medical diagnosis, fraud detection, personalized recommendations, and self-driving cars.\n",
+            "from_history": true,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 2544,
+              "output_tokens": 145,
+              "total_tokens": 2689
+            },
+            "created_at": 1764538931
+          },
+          {
+            "id": "bfe77b4d-039e-41b2-bdeb-36a28faac514",
+            "content": "Tell me what is my name?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1764538934
+          },
+          {
+            "id": "74a8abb9-0325-4bc6-8f4a-a84f3ce8b542",
+            "content": "Your name is Kiran Kumar.\n",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 1019,
+              "output_tokens": 7,
+              "total_tokens": 1026
+            },
+            "created_at": 1764538934
+          }
+        ],
+        "input": {
+          "input_content": "Tell me what is my name?"
+        }
+      }
+    ],
+    "summary": null,
+    "created_at": 1764538837,
+    "updated_at": 1764538935,
+    "session_type": "agent"
+  }
+]

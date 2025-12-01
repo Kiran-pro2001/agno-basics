@@ -1,0 +1,19 @@
+[project]
+name = "agno-basics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno>=2.3.4",
+    "google-genai>=1.52.0",
+    "google-generativeai>=0.8.5",
+    "openai>=2.8.1",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.44",
+]
+
+[tool.uv.workspace]
+members = [
+    "new",
+]
